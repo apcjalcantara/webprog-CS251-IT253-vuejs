@@ -1,5 +1,6 @@
 <template>
   <h1>{{ message }}</h1>
+  <h2>Updated with Github.dev</h2>
 </template>
 
 <script>
