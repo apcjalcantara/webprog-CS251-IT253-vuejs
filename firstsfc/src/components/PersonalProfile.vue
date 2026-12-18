@@ -1,5 +1,4 @@
-<!DOCTYPE html>
-<html>
+<template>
 <head>
     <title>Personal Profile</title>
 </head>
@@ -18,6 +17,7 @@
             <strong>Hobbies:</strong> Hiking and Gaming
         </p>
     </div>
+</template>
 
-</body>
-</html>
+<script></script>
+<style></style>
