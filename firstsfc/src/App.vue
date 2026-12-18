@@ -1,9 +1,8 @@
-
 <template>
   <h1>{{ message }}</h1>
-  <h2>Updated with Github.dev</h2>
+  <h2>Updated via github.dev</h2>
 
-  <h1>Water</h1>
+  <h1>Food</h1>
   <food-item />
   <food-item />
   <food-item />
@@ -13,7 +12,7 @@
 export default {
   data() {
     return {
-      message: "Hello World"
+      message: 'Greetings!'
     };
   }
 };
