@@ -6,7 +6,7 @@
 
     <p>
       <strong>Name:</strong> Tyrese Javier D. Alcantara <br>
-      <strong>Course:</strong> BSIT <br>
+      <strong>Course:</strong> BS Information Technology <br>
       <strong>School:</strong> Asia Pacific College <br>
       <strong>Hobbies:</strong> Hiking and Gaming
     </p>
