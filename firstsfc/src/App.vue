@@ -3,9 +3,8 @@
   <h2>Updated via github.dev</h2>
 
   <h1>Food</h1>
-  <food-item />
-  <food-item />
-  <food-item />
+  <food-item/>
+  <food-item2/>
 </template>
 
 <script>
