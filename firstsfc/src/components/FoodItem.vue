@@ -9,8 +9,8 @@
 export default {
   data() {
     return {
-      name: 'Water',
-      message: 'I like water'
+      name: 'Apples',
+      message: 'I like apples'
     }
   }
 };
